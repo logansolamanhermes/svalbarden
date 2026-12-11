@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img">
+<rect width="1600" height="900" fill="#0A0E17"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#0D9488">FIG 03.2 — COORDINATE GRID · SPECIMEN</text>
+<line x1="200" y1="120" x2="200" y2="820" stroke="#FFFFFF" stroke-width="1" opacity="0.14"/>
+<text x="200" y="100" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.5" fill="#C8D0DC" text-anchor="middle" font-weight="400">78°N</text>
+<line x1="430" y1="120" x2="430" y2="820" stroke="#FFFFFF" stroke-width="1" opacity="0.14"/>
+<text x="430" y="100" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.5" fill="#C8D0DC" text-anchor="middle" font-weight="400">77°N</text>
+<line x1="660" y1="120" x2="660" y2="820" stroke="#FFFFFF" stroke-width="1" opacity="0.14"/>
+<text x="660" y="100" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.5" fill="#C8D0DC" text-anchor="middle" font-weight="400">76°N</text>
+<line x1="890" y1="120" x2="890" y2="820" stroke="#FFFFFF" stroke-width="1" opacity="0.14"/>
+<text x="890" y="100" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.5" fill="#C8D0DC" text-anchor="middle" font-weight="400">75°N</text>
+<line x1="1120" y1="120" x2="1120" y2="820" stroke="#FFFFFF" stroke-width="1" opacity="0.14"/>
+<text x="1120" y="100" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.5" fill="#C8D0DC" text-anchor="middle" font-weight="400">74°N</text>
+<line x1="1350" y1="120" x2="1350" y2="820" stroke="#FFFFFF" stroke-width="1" opacity="0.14"/>
+<text x="1350" y="100" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.5" fill="#C8D0DC" text-anchor="middle" font-weight="400">73°N</text>
+<line x1="120" y1="180" x2="1480" y2="180" stroke="#0D9488" stroke-width="1" opacity="0.35"/>
+<text x="96" y="185" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.5" fill="#C8D0DC" text-anchor="end" font-weight="400">15°E</text>
+<line x1="120" y1="330" x2="1480" y2="330" stroke="#0D9488" stroke-width="1" opacity="0.35"/>
+<text x="96" y="335" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.5" fill="#C8D0DC" text-anchor="end" font-weight="400">17°E</text>
+<line x1="120" y1="480" x2="1480" y2="480" stroke="#0D9488" stroke-width="1" opacity="0.35"/>
+<text x="96" y="485" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.5" fill="#C8D0DC" text-anchor="end" font-weight="400">19°E</text>
+<line x1="120" y1="630" x2="1480" y2="630" stroke="#0D9488" stroke-width="1" opacity="0.35"/>
+<text x="96" y="635" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.5" fill="#C8D0DC" text-anchor="end" font-weight="400">21°E</text>
+<line x1="120" y1="780" x2="1480" y2="780" stroke="#0D9488" stroke-width="1" opacity="0.35"/>
+<text x="96" y="785" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.5" fill="#C8D0DC" text-anchor="end" font-weight="400">23°E</text>
+<text x="64" y="860" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#C8D0DC" text-anchor="start" font-weight="400">0.5 PT COORDINATE GRID · TEAL LONGITUDE · GRIDS BEHIND TYPE</text>
+<circle cx="800" cy="300" r="90" fill="#0A0E17" stroke="#FFFFFF" stroke-width="1" stroke-dasharray="5 4"/>
+<circle cx="800" cy="300" r="43" fill="none" stroke="#FFFFFF" stroke-width="5"/><line x1="757" y1="300" x2="843" y2="300" stroke="#0D9488" stroke-width="4"/><circle cx="800" cy="300" r="6" fill="#0D9488"/><line x1="800" y1="257" x2="800" y2="273" stroke="#0D9488" stroke-width="4"/>
+<text x="800" y="420" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#FFFFFF" text-anchor="middle" font-weight="400">CLEAR FIELD — 1 RING-DIAMETER</text>
+</svg>
