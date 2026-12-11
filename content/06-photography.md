@@ -1,6 +1,6 @@
 ---
 title: Photography & Art Direction
-updated: v1.0
+updated: v1.4
 file: 06-photography.md
 ---
 # PHOTOGRAPHY & ART DIRECTION

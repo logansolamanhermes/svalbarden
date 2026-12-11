@@ -1,6 +1,6 @@
 ---
 title: Overview & Contents
-updated: Source of record · v1.0
+updated: Source of record · v1.4
 file: index.md
 ---
 # OVERVIEW & CONTENTS
@@ -86,3 +86,4 @@ Every page reserves a fixed slot for its visual. Slots are listed here so the re
 - **v1.3** — Artwork Register now embeds the real image for every artwork: each register row shows a linked thumbnail of its SVG/JPG from assets/img/, with the filename kept as a small caption underneath — no filename-only references.
 - **v1.2** — Pure static HTML rebuild: every page now carries its full rendered content, navigation, crumbs, pager and footer baked in at build time, with site config and the search index inlined — no runtime fetch of content/_config.json, content/*.md or content/_search.json is needed to read a page. Added `.nojekyll` so the legacy Jekyll deployment can no longer drop underscore-prefixed files.
 - **v1.1** — Eleven SVG artworks added: latring-lockup.svg, latring-mantra-lockup.svg, lockup-misuse-grid.svg, index-anatomy.svg, coordinate-grid.svg, type-specimen.svg, volume-tiers.svg, zdepth-framing.svg, index-glide-storyboard.svg, labels-exploded.svg, cobrand-lockup.svg. Three photographs (field-vs-studio.jpg, studio-reject.jpg, summit.jpg) uploaded to assets/img/.
+- **v1.4** — Deep-skin retrofit: distinct layout skeleton per the differentiation gate (polar archetype — restructured shell, nav position, type scale and figure framing) and all eleven SVG diagrams redrawn in the matching diagram style.

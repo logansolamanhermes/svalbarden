@@ -1,6 +1,6 @@
 ---
 title: Graphic Ingredients
-updated: v1.0
+updated: v1.4
 file: 03-graphic-ingredients.md
 ---
 # GRAPHIC INGREDIENTS

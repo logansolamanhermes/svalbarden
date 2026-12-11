@@ -1,6 +1,6 @@
 ---
 title: Apparel & Labeling
-updated: v1.0
+updated: v1.4
 file: 08-apparel-labeling.md
 ---
 # APPAREL & LABELING

@@ -1,6 +1,6 @@
 ---
 title: Brand Mission & Behavior
-updated: v1.0
+updated: v1.4
 file: 01-brand-mission.md
 ---
 # BRAND MISSION & BEHAVIOR

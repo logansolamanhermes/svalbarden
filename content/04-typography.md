@@ -1,6 +1,6 @@
 ---
 title: Typography & Hierarchy
-updated: v1.0
+updated: v1.4
 file: 04-typography.md
 ---
 # TYPOGRAPHY & HIERARCHY

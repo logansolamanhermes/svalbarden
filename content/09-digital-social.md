@@ -1,6 +1,6 @@
 ---
 title: Digital, Social & Co-Branding
-updated: v1.0
+updated: v1.4
 file: 09-digital-social.md
 ---
 # DIGITAL, SOCIAL & CO-BRANDING

@@ -1,6 +1,6 @@
 ---
 title: Color & Brand Volume
-updated: v1.0
+updated: v1.4
 file: 05-color-volume.md
 ---
 # COLOR & BRAND VOLUME

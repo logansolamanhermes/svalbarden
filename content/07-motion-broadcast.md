@@ -1,6 +1,6 @@
 ---
 title: Motion & Broadcast
-updated: v1.0
+updated: v1.4
 file: 07-motion-broadcast.md
 ---
 # MOTION & BROADCAST

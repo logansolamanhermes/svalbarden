@@ -1,6 +1,6 @@
 ---
 title: Logo & The Latitude-Ring Emblem Portal
-updated: v1.0
+updated: v1.4
 file: 02-logo-latring.md
 ---
 # LOGO & THE LATITUDE-RING EMBLEM PORTAL
